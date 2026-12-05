@@ -1,58 +1,55 @@
-import sqlite3
+#Conditional statements 
+# price_per_bag=300
+# quantity= (int(input("total bags= ")))
+# total_price= price_per_bag*quantity 
+# if quantity>=100:
+#     discount=total_price*0.10 
+#     new_amount= total_price - discount
+#     print(f'final price (with 10% off)={new_amount}')
+# elif quantity>=50:
+#     discount=total_price*0.05 
+#     new_amount= total_price - discount
+#     print(f'final price (with 5% off)={new_amount}')
+# else:
+#     print(f"final amount( no discount): {total_price} ")
 
-DB_NAME = "contruction_inverntory.db"
+#-----------------------------------------------------------
+# num=int(input('Enter a number: '))
 
-def get_all_materials():
-    with sqlite3.connect(DB_NAME) as conn:
-        cursor = conn.cursor()
-        cursor.execute("SELECT id, item_name, category, quantity, unit_cost FROM materials")
-        return cursor.fetchall()
+# if num==0:
+#     print("Zero (Even)")
+# elif num>0:
+#     if num % 2==0:
+#         print("positive (Even)")
+#     else:
+#         print("Positive (Odd)")
+# elif num <0 :
+#     if num %2 ==0:
+#         print("Negative (Even )")
+#     else:
+#         print("Negative (Odd)")
+#-------------------------------------------
 
+# diameter = input('Bar size (8mm/10mm/12mm): ').strip().lower()
+# bundles=int(input("Bundles left: "))
 
-def add_materials(item_name, category, quantity, unit_cost):
-    with sqlite3.connect(DB_NAME) as conn:
-        cursor = conn.cursor()
-        cursor.execute("""
-            INSERT INTO materials (item_name, category, quantity, unit_cost)
-            VALUES (?, ?, ?, ?)
-        """, (item_name, category, quantity, unit_cost))
-        return True 
+# if diameter in("8" ,"8mm") and bundles < 2:
+#     print ("Reorder 8mm steel imediately")
+# elif diameter in ("10", "10mm","12", "12mm" ) and bundles < 3:
+#     print("low stock of heavy bars - place order")
+# else :
+#     print("stock is ok")
+#---------------------------------------
 
+marks = int(input("Enter your marks: "))
 
-def Update_stock(item_id, new_quantity):
-    with sqlite3.connect(DB_NAME) as conn:
-        cursor = conn.cursor()
-        cursor.execute("""
-            UPDATE materials
-            SET quantity = ?
-            WHERE id = ?
-        """, (new_quantity, item_id))
-        return cursor.rowcount > 0
-
-
-def delete_material(item_id):
-    with sqlite3.connect(DB_NAME) as conn:
-        cursor = conn.cursor()
-        cursor.execute("DELETE FROM materials WHERE id = ?", (item_id,))
-        return cursor.rowcount > 0
-
-
-if __name__ == "__main__":
-    print("---- 1. Testing add_materials() ----")
-    add_materials("Safety Helmets", "Safety", 50, 250)
-    print("Added 'Safety Helmets'")
-
-    print('\n---- 2. Testing get_all_materials() ----')
-    materials = get_all_materials()
-    for item in materials:
-        print(item)
-
-    print("\n---- 3. Testing update_stock() ----")
-    if Update_stock(1, 150):
-        print("Stock updated successfully for ID 1")
-
-    print('\n---- 4. Testing delete_material() ----')
-    for m in get_all_materials():
-        if m[1] == "Safety Helmets":  # Fixed: removed trailing space
-            if delete_material(m[0]):
-                print(f"Deleted 'Safety Helmets' (ID {m[0]}) successfully!")
+if marks <0 or marks >100 :
+    print("Invalid marks ")
+elif marks >=75 :
+    print('Distincation ')
+elif marks >=65:
+    print ('First class ')
+elif marks>=40:
+    print ("pass") 
+else:
+    print("Fail")
