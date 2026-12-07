@@ -41,15 +41,44 @@
 #     print("stock is ok")
 #---------------------------------------
 
-marks = int(input("Enter your marks: "))
+# marks = int(input("Enter your marks: "))
 
-if marks <0 or marks >100 :
-    print("Invalid marks ")
-elif marks >=75 :
-    print('Distincation ')
-elif marks >=65:
-    print ('First class ')
-elif marks>=40:
-    print ("pass") 
+# if marks <0 or marks >100 :
+#     print("Invalid marks ")
+# elif marks >=75 :
+#     print('Distincation ')
+# elif marks >=65:
+#     print ('First class ')
+# elif marks>=40:
+#     print ("pass") 
+# else:
+#     print("Fail")
+##_-----------------------------------
+
+# balance=5000
+# new_balance= None
+
+# amount=int(input("Enter withdrwal amount : "))
+# if amount <=0 :
+#     print("Invalid Amount")
+# elif amount % 100 != 0:
+#     print("Enter amount in multiples of 100")
+# elif amount > balance :
+#     print("Insuufficient balance  ")
+# else :
+#     new_balance= balance - amount 
+#     print(f'Withdrawal successful. Remaining Balance: {new_balance}')
+##--------------------------------------------------------------------
+
+a = int(input("Enter a:"))
+b = int(input("Enter b:"))
+c = int(input("Enter c:"))
+
+if a<=0 or b<=0 or c<=0 or (a+b<=c )or(a+c<=b) or (b+c<=a):
+    print("Not a valid triangle")
+elif a==b==c:
+    print('Equilateral Triangle')
+elif  a==b or b==c or a==c :
+    print("Issoceles triangle")
 else:
-    print("Fail")
+    print("Scalene triangle")
