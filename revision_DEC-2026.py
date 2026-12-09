@@ -84,3 +84,52 @@
 #     print("Scalene triangle")
 
 """ Looping statements """
+
+# day=1
+# while day <=7:
+#     print(f"Water curing - Day {day}")
+#     day +=1
+##-------------------------------
+
+# bags_in_stock=100
+# while bags_in_stock >=15:
+#     print(f"Bags remaining : {bags_in_stock}")
+#     bags_in_stock -=15
+
+# print('Time to reorder bags')
+
+##-------------------------------------
+"""PIN example """
+# correct_pin = "1234"
+# entered_pin = ""
+
+# while entered_pin != correct_pin:
+#     entered_pin=input("Enter site gate PIN: ").strip()
+
+# print("Access Granted")
+##---------------------------------------
+
+# secert =7
+# guess=0
+
+# while guess !=secert:
+#     guess=int(input('Enter a secret number (1-10): '))
+#     if guess!=secert:
+#         print('Wrong, try agian !')    
+
+# print("Yau got ittt !!!! ")
+##-------------------------------------------
+# workers=[6,8,5]
+# i=0
+# while i<len(workers):
+#     print(workers[i])
+#     i+=1
+##----------------------------
+
+"""FOR loops """
+daily_workers=[6,8,5,9,7]
+total=0
+for workers in daily_workers:
+    total += workers
+    
+    print(f"total workerrs days: - {total}")
