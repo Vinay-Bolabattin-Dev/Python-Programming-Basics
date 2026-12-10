@@ -127,9 +127,42 @@
 ##----------------------------
 
 """FOR loops """
-daily_workers=[6,8,5,9,7]
-total=0
-for workers in daily_workers:
-    total += workers
+# daily_workers=[6,8,5,9,7]
+# total=0
+# for workers in daily_workers:
+#     total += workers
     
-    print(f"total workerrs days: - {total}")
+#     print(f"total workerrs days: - {total}")
+
+##---------------------------------------------
+
+# daily_workers = [6,8,5,9,7] 
+# peak_count=0
+# for workers in daily_workers:
+#     if workers > 7:
+#         print(f"Peak day: {workers} workers")
+#         peak_count+=1
+        
+    
+# print(f"Total peak days: {peak_count}")
+##---------------------------------------------
+# orders=[25,60,120,40,85,15]
+# bulk_orders=[]
+
+# for bags in orders:
+#     if bags>=50:
+#         bulk_orders.append(bags)
+
+# print(f"Bulk order : {bulk_orders}")
+##-----------------------------------------------
+
+daily_workers=[6,8,5,9,7]
+highest =daily_workers[0]
+
+for workers in daily_workers:
+    if workers>highest:
+        highest=workers
+
+print (f"Highest worker count: {highest}")
+
+    
