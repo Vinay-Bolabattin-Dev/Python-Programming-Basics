@@ -156,13 +156,32 @@
 # print(f"Bulk order : {bulk_orders}")
 ##-----------------------------------------------
 
-daily_workers=[6,8,5,9,7]
-highest =daily_workers[0]
+# daily_workers=[6,8,5,9,7]
+# highest =daily_workers[0]
 
-for workers in daily_workers:
-    if workers>highest:
-        highest=workers
+# for workers in daily_workers:
+#     if workers>highest:
+#         highest=workers
 
-print (f"Highest worker count: {highest}")
+# print (f"Highest worker count: {highest}")
+##----------------------------------------------
 
+mixer_loads = [4, 7, 3, 8, 6, 2, 7]
+
+full_loads=[]
+total_m3=0
+biggest_load= mixer_loads[0]
+
+for load in mixer_loads:
+
+    total_m3 += load
+    if load >=6:
+        full_loads.append(load)
+    if load > biggest_load:
+        biggest_load=load
     
+
+print(f"Full load: {full_loads}")
+print(f"total concrete pured: {total_m3} m3")
+print(f"Biggest single load: {biggest_load} m3")
+
