@@ -166,22 +166,63 @@
 # print (f"Highest worker count: {highest}")
 ##----------------------------------------------
 
-mixer_loads = [4, 7, 3, 8, 6, 2, 7]
+# mixer_loads = [4, 7, 3, 8, 6, 2, 7]
 
-full_loads=[]
-total_m3=0
-biggest_load= mixer_loads[0]
+# full_loads=[]
+# total_m3=0
+# biggest_load= mixer_loads[0]
 
-for load in mixer_loads:
+# for load in mixer_loads:
 
-    total_m3 += load
-    if load >=6:
-        full_loads.append(load)
-    if load > biggest_load:
-        biggest_load=load
+#     total_m3 += load
+#     if load >=6:
+#         full_loads.append(load)
+#     if load > biggest_load:
+#         biggest_load=load
     
 
-print(f"Full load: {full_loads}")
-print(f"total concrete pured: {total_m3} m3")
-print(f"Biggest single load: {biggest_load} m3")
+# print(f"Full load: {full_loads}")
+# print(f"total concrete pured: {total_m3} m3")
+# print(f"Biggest single load: {biggest_load} m3")
+## ------------------------------------------------------
 
+
+# guess=" "
+
+# while guess !='Done':
+#     guess= input("curing done or not (type done): ").strip()
+#     if guess !="Done":
+#         print("Keep going curing is not done Yet")
+
+# print("Morning curing is done")  
+
+# log_code=""
+
+# while log_code!="1412":
+#     log_code= (input("Enter a log code (1412): ")).strip()
+#     if log_code != " 1412":
+#         print("Wrong slab log code ! please enter agian: ")
+
+# print("Log code is correct ")
+
+
+   
+curing_liters = [180, 220, 150, 260, 190, 240, 175]
+
+heavy_sessions=[]
+total_liters=0
+highest_session=curing_liters[0]
+heavy_count=0
+
+for litters in curing_liters:
+    total_liters +=litters
+    if litters>=200:
+        heavy_sessions.append(litters)
+        heavy_count +=1
+    if litters >highest_session:
+        highest_session=litters
+
+print(f" Heavy sessions(>=200L): {heavy_sessions}")
+print(f"Heavy session count: {heavy_count}")
+print(f"total water count: {total_liters}")
+print(f"Highest single session : {highest_session}")
