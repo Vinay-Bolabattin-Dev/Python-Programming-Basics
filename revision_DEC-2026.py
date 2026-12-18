@@ -207,22 +207,84 @@
 
 
    
-curing_liters = [180, 220, 150, 260, 190, 240, 175]
+# curing_liters = [180, 220, 150, 260, 190, 240, 175]
 
-heavy_sessions=[]
-total_liters=0
-highest_session=curing_liters[0]
-heavy_count=0
+# heavy_sessions=[]
+# total_liters=0
+# highest_session=curing_liters[0]
+# heavy_count=0
 
-for litters in curing_liters:
-    total_liters +=litters
-    if litters>=200:
-        heavy_sessions.append(litters)
-        heavy_count +=1
-    if litters >highest_session:
-        highest_session=litters
+# for litters in curing_liters:
+#     total_liters +=litters
+#     if litters>=200:
+#         heavy_sessions.append(litters)
+#         heavy_count +=1
+#     if litters >highest_session:
+#         highest_session=litters
 
-print(f" Heavy sessions(>=200L): {heavy_sessions}")
-print(f"Heavy session count: {heavy_count}")
-print(f"total water count: {total_liters}")
-print(f"Highest single session : {highest_session}")
+# print(f" Heavy sessions(>=200L): {heavy_sessions}")
+# print(f"Heavy session count: {heavy_count}")
+# print(f"total water count: {total_liters}")
+# print(f"Highest single session : {highest_session}")
+##----------------------------------------------------------
+
+# temps = [32, 29, 34, 28, 31, 27, 33]
+
+# cool_days = []
+# total_temp=0
+# lowest_temp =temps[0]
+# cool_count=0
+
+# for temp in temps:
+#     total_temp+=temp
+#     if temp <=30:
+#         cool_days.append(temp)
+#         cool_count +=1
+#     if temp <lowest_temp:
+#         lowest_temp=temp
+
+
+# avg_temp = total_temp / len(temps)
+
+# print(f"Cool days (<= 30 C): {cool_days}")
+# print(f"Cool day count: {cool_count}")
+# print(f"Average temperature: {avg_temp:.2f} C")
+# print(f"Lowest temperature: {lowest_temp} C")
+##--------------------------------------------------
+"""String """
+
+# row_log="Morning, Afternoon, Evening "
+
+# clean_log= row_log.strip().lower()
+
+# print(clean_log)
+
+# split_log=row_log.split(",")
+
+# print(split_log)
+
+# clean_session=[]
+
+# for session in split_log:
+#     clean_session.append(session.strip())
+
+# print(clean_session)
+##-------------------------------------------
+
+raw_order = "  Cement,  STEEL , sand , BRICKS , gravel  "
+
+clean_log=raw_order.strip().lower().replace('bricks', 'fly ash bricks').split(",")
+
+print(clean_log)
+
+clean_iteam=[]
+total_iteam=0
+
+for iteams in clean_log:
+    clean_iteam.append(iteams.strip())
+    total_iteam = len(clean_iteam)
+    
+    
+print(f"clean iteam : {clean_iteam}")
+print(total_iteam)
+
