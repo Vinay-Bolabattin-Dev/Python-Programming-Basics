@@ -251,7 +251,9 @@
 # print(f"Average temperature: {avg_temp:.2f} C")
 # print(f"Lowest temperature: {lowest_temp} C")
 ##--------------------------------------------------
-"""String """
+"""String
+>immutable
+>data stored in side quetos ( ''/ ""  ) """
 
 # row_log="Morning, Afternoon, Evening "
 
@@ -271,20 +273,76 @@
 # print(clean_session)
 ##-------------------------------------------
 
-raw_order = "  Cement,  STEEL , sand , BRICKS , gravel  "
+# raw_order = "  Cement,  STEEL , sand , BRICKS , gravel  "
 
-clean_log=raw_order.strip().lower().replace('bricks', 'fly ash bricks').split(",")
+# clean_log=raw_order.strip().lower().replace('bricks', 'fly ash bricks').split(",")
 
-print(clean_log)
+# print(clean_log)
 
-clean_iteam=[]
-total_iteam=0
+# clean_iteam=[]
+# total_iteam=0
 
-for iteams in clean_log:
-    clean_iteam.append(iteams.strip())
-    total_iteam = len(clean_iteam)
+# for iteams in clean_log:
+#     clean_iteam.append(iteams.strip())
+#     total_iteam = len(clean_iteam)
     
     
-print(f"clean iteam : {clean_iteam}")
-print(total_iteam)
+# print(f"clean iteam : {clean_iteam}")
+# print(total_iteam)
 
+##------------------------------------------
+
+# str="Rohit sharma "
+# A=str[0:4]
+# print(A)
+
+##---------------------
+""" List Data type
+> mutable 
+> stores multiple elements in single variable(integer, floot, string 
+>it can contain another list inside it 
+> written inside [ square brackets ]"""
+
+# materials = ["cement", "sand", "bricks", "steel", "gravel"]
+
+# materials[2]="fly ash bricks"
+# print(materials)
+
+# materials.append("water proof liquid")
+# print(materials)
+
+# materials.insert(1,"binding wire")
+# print(materials)
+
+# materials.remove("gravel")
+# print(materials)
+# materials.sort()
+
+
+# first_iteam=materials[-6]
+# print(f"1st iteam:  {first_iteam}")
+
+# last_iteam=materials[-1]
+# print(f"last iteam: {last_iteam}")
+
+# total_iteam=len(materials)
+# print(f"total iteam: {total_iteam}")
+
+# materials.sort(reverse=True)
+
+# print(materials)
+
+##------------------------------------
+days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+batch_code = "SLAB-DEC-2026-S1"
+
+week_on= days[ :3]
+print(week_on)
+week_end=days[-2:]
+print(week_end)
+
+A=batch_code[5:8]
+print(A)
+
+B=batch_code[9:13]
+print(B)
