@@ -333,16 +333,54 @@
 # print(materials)
 
 ##------------------------------------
-days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
-batch_code = "SLAB-DEC-2026-S1"
+# days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+# batch_code = "SLAB-DEC-2026-S1"
 
-week_on= days[ :3]
-print(week_on)
-week_end=days[-2:]
-print(week_end)
+# week_on= days[ :3]
+# print(week_on)
+# week_end=days[-2:]
+# print(week_end)
 
-A=batch_code[5:8]
-print(A)
+# A=batch_code[5:8]
+# print(A)
 
-B=batch_code[9:13]
-print(B)
+# B=batch_code[9:13]
+# print(B)
+
+##------------------
+""" Tuples 
+> immutable 
+>written inside (
+> Allows Duplication ex (1,2,2,3)
+> comma is must for single element (1, ) )"""
+
+# slab_dims = (40, 30, 6)  
+# curing_slots = ("morning", "afternoon", "evening", "morning")
+
+# length, width,thickness =slab_dims
+
+# area= length*width
+# print(f"area of slab is : {area} sq ft , and thinkness of slab : {thickness}  ")
+# count=curing_slots.count("morning")
+# print(count)
+
+# A= curing_slots.index("evening")
+# print(A)
+
+##-----------------------------------------
+phases = ("excavation", "foundation", "plinth", "columns", "slab", "brickwork", "plastering")
+
+basement=phases[0:3]
+print(f"base work:{basement}")
+
+strucker=phases[3:5]
+print(f"building strucker work : {strucker}")
+
+finishing=phases[5:]
+print(f"finishing : {finishing}")
+
+alternate=phases[::2]
+print(f"alternate phase : {alternate}")
+
+reversed=phases[::-1]
+print(reversed)
