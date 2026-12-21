@@ -368,19 +368,60 @@
 # print(A)
 
 ##-----------------------------------------
-phases = ("excavation", "foundation", "plinth", "columns", "slab", "brickwork", "plastering")
+# phases = ("excavation", "foundation", "plinth", "columns", "slab", "brickwork", "plastering")
 
-basement=phases[0:3]
-print(f"base work:{basement}")
+# basement=phases[0:3]
+# print(f"base work:{basement}")
 
-strucker=phases[3:5]
-print(f"building strucker work : {strucker}")
+# strucker=phases[3:5]
+# print(f"building strucker work : {strucker}")
 
-finishing=phases[5:]
-print(f"finishing : {finishing}")
+# finishing=phases[5:]
+# print(f"finishing : {finishing}")
 
-alternate=phases[::2]
-print(f"alternate phase : {alternate}")
+# alternate=phases[::2]
+# print(f"alternate phase : {alternate}")
 
-reversed=phases[::-1]
-print(reversed)
+# reversed=phases[::-1]
+# print(reversed)
+##-------------------------------
+"""SET
+> unordered = no indexing 
+> unique= no duplicates
+> set is mutable but its elements are immutable ( str, int, tuples)
+uses {}"""
+
+
+# suplier_a={"cement", "sand", "bricks", "steel", "sand"}
+# suplier_b={"steel", "gravel", 'cement',"waterproof liquid"}
+
+# print(suplier_a)
+
+# suplier_a.add("binding wire")
+# print(suplier_a)
+
+# all_union=suplier_a.union(suplier_b)
+# print(all)
+
+# difference=suplier_a - suplier_b
+# print(difference)
+
+##--------------------------------
+
+day_1_list = ["ramesh", "suresh", "mahesh", "ramesh", "vijay", "suresh"]
+day_2_list = ["suresh", "amit", "vijay", "kiran", "amit"]
+
+A= set(day_1_list)
+B=set(day_2_list)
+
+day1=len(A)
+print(f"total workers on day 1 : {day1}")
+
+daily_worker=A.intersection(B)
+print(f"wokers who came on both days: {daily_worker}")
+
+day2 = B-A
+print(f"workers who came only on day 2: {day2} ")
+
+A.discard("mahesh")
+print(A)
