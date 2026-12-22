@@ -408,20 +408,98 @@ uses {}"""
 
 ##--------------------------------
 
-day_1_list = ["ramesh", "suresh", "mahesh", "ramesh", "vijay", "suresh"]
-day_2_list = ["suresh", "amit", "vijay", "kiran", "amit"]
+# day_1_list = ["ramesh", "suresh", "mahesh", "ramesh", "vijay", "suresh"]
+# day_2_list = ["suresh", "amit", "vijay", "kiran", "amit"]
 
-A= set(day_1_list)
-B=set(day_2_list)
+# A= set(day_1_list)
+# B=set(day_2_list)
 
-day1=len(A)
-print(f"total workers on day 1 : {day1}")
+# day1=len(A)
+# print(f"total workers on day 1 : {day1}")
 
-daily_worker=A.intersection(B)
-print(f"wokers who came on both days: {daily_worker}")
+# daily_worker=A.intersection(B)
+# print(f"wokers who came on both days: {daily_worker}")
 
-day2 = B-A
-print(f"workers who came only on day 2: {day2} ")
+# day2 = B-A
+# print(f"workers who came only on day 2: {day2} ")
 
-A.discard("mahesh")
-print(A)
+# A.discard("mahesh")
+# print(A)
+
+##------------------------------------------------------
+""" Dictionary
+> store data in key:value pairs
+> uses {} 
+> cant have same key's 
+> unordered 
+> mutuable 
+> No Duplicate 
+"""
+# expense={
+#     "item":"cement",
+#     "qty":100,
+#     "rate": 300,
+#     "paid": False
+# }
+# print(f"Item: {expense['item']}, Rate: {expense['rate']}")
+
+# expense["total"]= expense["qty"] * expense["rate"]
+# print(expense["total"])
+
+# expense.update({"paid" : True})
+# print(expense["paid"])
+
+# print("\n--- Updated Record ---")
+# for key, value in expense.items():
+#     print(f"{key}: {value}")
+
+##---------------------------------
+# worker = {
+#     "name": "ramesh",
+#     "days": 5,
+#     "daily_rate": 600
+# }
+
+# worker["total_pay"]=worker["days"] * worker["daily_rate"]
+# print(worker["total_pay"])
+
+# worker.update({"days":6})
+# worker["total_pay"]=worker["days"] * worker["daily_rate"] # recalculating after updation
+
+# for key,value in worker.items():
+#     print(f"{key}: {value}")
+
+##-------------------------------------------------
+
+# expenses = [
+#     {"item": "cement", "qty": 10, "rate": 380},
+#     {"item": "sand", "qty": 2, "rate": 1500},
+#     {"item": "bricks", "qty": 500, "rate": 8}
+# ]
+
+# grand_total=0
+
+# for exp in expenses:
+#     cost=exp["qty"]*exp["rate"]
+#     print(f"{exp["item"]}: {cost}")
+#     grand_total += cost 
+
+# print(f"grand total: {grand_total}")
+
+##-------------------------------------
+expenses = [
+    {"item": "cement", "qty": 10, "rate": 380, "paid": True},
+    {"item": "sand", "qty": 2, "rate": 1500, "paid": False},
+    {"item": "bricks", "qty": 500, "rate": 8, "paid": False},
+    {"item": "steel", "qty": 5, "rate": 650, "paid": True}
+]
+
+pending_total=0
+
+for exp in expenses:
+    if not exp["paid"]:
+        cost=exp["qty"] * exp["rate"]
+        print(f"{exp["item"]}: {cost}")
+
+        pending_total+=cost
+print(f"pending total= {pending_total}")
