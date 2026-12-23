@@ -487,19 +487,63 @@ uses {}"""
 # print(f"grand total: {grand_total}")
 
 ##-------------------------------------
+# expenses = [
+#     {"item": "cement", "qty": 10, "rate": 380, "paid": True},
+#     {"item": "sand", "qty": 2, "rate": 1500, "paid": False},
+#     {"item": "bricks", "qty": 500, "rate": 8, "paid": False},
+#     {"item": "steel", "qty": 5, "rate": 650, "paid": True}
+# ]
+
+# pending_total=0
+
+# for exp in expenses:
+#     if not exp["paid"]:
+#         cost=exp["qty"] * exp["rate"]
+#         print(f"{exp["item"]}: {cost}")
+
+#         pending_total+=cost
+# print(f"pending total= {pending_total}")
+##-------------------------------------------
+# expenses = [
+#     {"item": "cement", "qty": 10, "rate": 380, "paid": True},
+#     {"item": "sand", "qty": 2, "rate": 1500, "paid": False},
+#     {"item": "bricks", "qty": 500, "rate": 8, "paid": False},
+#     {"item": "steel", "qty": 5, "rate": 650, "paid": True},
+#     {"item": "water", "qty": 3, "rate": 200, "paid": False}
+# ]
+
+# paid_total=0
+# pending_total=0
+# pending_count=0
+
+# for exp in expenses:
+#     cost=exp["qty"] * exp["rate"]
+#     if exp["paid"]:
+#         paid_total+=cost
+#     else:
+#         pending_total+=cost
+#         pending_count+=1
+
+# print(f"total paid: {paid_total}")
+# print(f"total pending: {pending_total}")
+# print(f"pending bill count: {pending_count}")
+
+#---------------------------------------------------
+
 expenses = [
-    {"item": "cement", "qty": 10, "rate": 380, "paid": True},
-    {"item": "sand", "qty": 2, "rate": 1500, "paid": False},
-    {"item": "bricks", "qty": 500, "rate": 8, "paid": False},
-    {"item": "steel", "qty": 5, "rate": 650, "paid": True}
+    {"item": "cement", "qty": 10, "rate": 380},
+    {"item": "sand", "qty": 2, "rate": 1500},
+    {"item": "bricks", "qty": 500, "rate": 8},
+    {"item": "steel", "qty": 5, "rate": 650}
 ]
 
-pending_total=0
+max_cost=0
+max_item= ""
 
 for exp in expenses:
-    if not exp["paid"]:
-        cost=exp["qty"] * exp["rate"]
-        print(f"{exp["item"]}: {cost}")
+    cost=exp["qty"] * exp["rate"]
+    if cost>max_cost:
+        max_cost=cost   
+        max_item=exp['item']
 
-        pending_total+=cost
-print(f"pending total= {pending_total}")
+print(f"most expensive: {max_item}: {max_cost}")
