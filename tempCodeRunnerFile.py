@@ -528,22 +528,51 @@ uses {}"""
 # print(f"total pending: {pending_total}")
 # print(f"pending bill count: {pending_count}")
 
-#---------------------------------------------------
+##---------------------------------------------------
 
-expenses = [
-    {"item": "cement", "qty": 10, "rate": 380},
-    {"item": "sand", "qty": 2, "rate": 1500},
-    {"item": "bricks", "qty": 500, "rate": 8},
-    {"item": "steel", "qty": 5, "rate": 650}
-]
+# expenses = [
+#     {"item": "cement", "qty": 10, "rate": 380},
+#     {"item": "sand", "qty": 2, "rate": 1500},
+#     {"item": "bricks", "qty": 500, "rate": 8},
+#     {"item": "steel", "qty": 5, "rate": 650}
+# ]
 
-max_cost=0
-max_item= ""
+# max_cost=0
+# max_item= ""
 
-for exp in expenses:
-    cost=exp["qty"] * exp["rate"]
-    if cost>max_cost:
-        max_cost=cost   
-        max_item=exp['item']
+# for exp in expenses:
+#     cost=exp["qty"] * exp["rate"]
+#     if cost>max_cost:
+#         max_cost=cost   
+#         max_item=exp['item']
 
-print(f"most expensive: {max_item}: {max_cost}")
+# print(f"most expensive: {max_item}: {max_cost}")
+##------------------------------------------------------
+# project = {
+#     "foundation": {"cement": 80, "steel_kg": 450, "done": True},
+#     "slab": {"cement": 120, "steel_kg": 900, "done": False},
+#     "brickwork": {"cement": 40, "steel_kg": 0, "done": False}
+# }
+
+# print(f"total cement bags for slab: {project["slab"]["cement"]}")
+
+# project["slab"].update({"done":True})
+# print(project["slab"]["done"])
+
+# project["slab"]["water_proof_liters"]=50
+# print(project.items())
+##----------------------------------------
+site_budget = {
+    "excavation": {"labor": 15000, "material": 5000},
+    "foundation": {"labor": 30000, "material": 65000},
+    "slab": {"labor": 45000, "material": 120000}
+}
+
+total_spent=0
+
+for phase, costs in site_budget.items():
+    phase_total= costs["labor"] + costs["material"]
+    print(f"phase name: {phase}={phase_total}")
+    total_spent+=phase_total
+
+print(f"Total site spents: {total_spent}")
