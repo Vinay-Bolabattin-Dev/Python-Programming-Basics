@@ -562,17 +562,118 @@ uses {}"""
 # project["slab"]["water_proof_liters"]=50
 # print(project.items())
 ##----------------------------------------
-site_budget = {
-    "excavation": {"labor": 15000, "material": 5000},
-    "foundation": {"labor": 30000, "material": 65000},
-    "slab": {"labor": 45000, "material": 120000}
-}
+# site_budget = {
+#     "excavation": {"labor": 15000, "material": 5000},
+#     "foundation": {"labor": 30000, "material": 65000},
+#     "slab": {"labor": 45000, "material": 120000}
+# }
 
-total_spent=0
+# total_spent=0
 
-for phase, costs in site_budget.items():
-    phase_total= costs["labor"] + costs["material"]
-    print(f"phase name: {phase}={phase_total}")
-    total_spent+=phase_total
+# for phase, costs in site_budget.items():
+#     phase_total= costs["labor"] + costs["material"]
+#     print(f"phase name: {phase}={phase_total}")
+#     total_spent+=phase_total
 
-print(f"Total site spents: {total_spent}")
+# print(f"Total site spents: {total_spent}")
+
+##----------------------------------------------
+
+""""Combain practice question """
+
+# expenses=[
+#     {"category": "Cement", "cost": 3000},
+#     {"category": "Sand", "cost": 3000},
+#     {"category": "Cement", "cost": 1900},
+#     {"category": "bricks", "cost": 4000},   
+#     {"category": "Sand", "cost": 1500},
+    
+# ]
+
+# total={}
+
+# for exp in expenses:
+#     cat=exp["category"] 
+#     cost=exp["cost"]
+
+
+#     if cat in total:
+#         total[cat]+=cost
+#     else:
+#         total[cat]=cost
+
+# print(total)
+##----------------------
+
+# s="swiss"
+# counts={ }
+
+# for ch in s:
+#     if ch in counts:
+#         counts[ch] +=1
+#     else:
+#         counts[ch]=1
+
+# frist_unique=None 
+# for ch in s:
+#     for ch in s:
+#         if counts[ch]==1:
+#             first_unique=ch 
+#             break
+
+# print(counts)
+
+##-------------------
+
+# items = ["cement", "sand", "cement", "bricks", "cement"]
+
+# total=0
+# other_iteam=0
+
+# for ch in items:
+#     if ch =="cement":
+#         total+=1
+#     else:
+#         other_iteam +=1
+
+
+
+# print(total)
+# print(other_iteam)
+##------------------------
+
+# items = ["cement", "sand", "cement", "bricks", "cement"]
+# counts = {}
+
+
+# for ch in items:
+#     counts[ch]=1
+
+# print(counts)
+##-------------------
+# workers = ["mason", "helper", "plumber", "mason"]
+# present = {}
+# count={}
+
+# for w in workers:
+#     if w in count:
+#         count[w] += 1
+#     else:
+#         count[w] = 1
+
+# print(present)
+# print(count)
+
+tools = ["drill", "hammer", "drill", "saw", "hammer", "drill"]
+
+count = {}
+
+for T in tools:
+    if T in count:
+        count[T]+= 1
+    else:
+        count[T]=1
+
+
+
+print(count)
