@@ -664,16 +664,52 @@ uses {}"""
 # print(present)
 # print(count)
 
-tools = ["drill", "hammer", "drill", "saw", "hammer", "drill"]
+# tools = ["drill", "hammer", "drill", "saw", "hammer", "drill"]
 
+# count = {}
+
+# for T in tools:
+#     if T in count:
+#         count[T]+= 1
+#     else:
+#         count[T]=1
+
+# print(count)
+
+##--------------------
+# deliveries=["sand","steel","cement", "sand","steel","sand"]
+
+# count={}
+
+# for material in deliveries:
+#     if material in count:
+#         count[material] += 1
+#     else:
+#         count[material] = 1
+
+# print(count)
+
+# vehicles = ["truck", "tractor ", "truck", "jcb", " tractor", "truck"]
+# count = {}
+
+# for material in vehicles:
+#     if material in count:
+#         count[material]+=1
+#     else:
+#         count[material]=1
+
+# print(count)
+
+tasks = ["curing", " plaster", "curing", "wiring ", "plaster", "curing"]
 count = {}
 
-for T in tools:
-    if T in count:
-        count[T]+= 1
-    else:
-        count[T]=1
 
+for t in tasks:
+    t=t.strip()
+    if t in count:
+        count[t]+=1
+    else:
+        count[t]=1
 
 
 print(count)
