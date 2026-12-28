@@ -700,16 +700,26 @@ uses {}"""
 
 # print(count)
 
-tasks = ["curing", " plaster", "curing", "wiring ", "plaster", "curing"]
-count = {}
+# tasks = ["curing", " plaster", "curing", "wiring ", "plaster", "curing"]
+# count = {}
 
 
-for t in tasks:
-    t=t.strip()
-    if t in count:
-        count[t]+=1
-    else:
-        count[t]=1
+# for t in tasks:
+#     t=t.strip()
+#     if t in count:
+#         count[t]+=1
+#     else:
+#         count[t]=1
 
+# print(count)
 
-print(count)
+##------------------------
+nums=(1,4,9,16,25,49,64,81,100)
+
+x= int(input("Enter a number x: "))
+i=0
+while i<len(nums):
+    if nums[i]==x:
+        print(f"found at index:", i)
+    i+=1
+
