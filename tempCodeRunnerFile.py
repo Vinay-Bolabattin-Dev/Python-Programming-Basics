@@ -714,12 +714,25 @@ uses {}"""
 # print(count)
 
 ##------------------------
-nums=(1,4,9,16,25,49,64,81,100)
+# nums=(1,4,9,16,25,49,64,81,100)
 
-x= int(input("Enter a number x: "))
-i=0
-while i<len(nums):
-    if nums[i]==x:
-        print(f"found at index:", i)
-    i+=1
+# x= int(input("Enter a number x: "))
+# i=0
+# while i<len(nums):
+#     if nums[i]==x:
+#         print(f"found at index:", i)
+#     i+=1
+##-------------------------------------
 
+""" Functions"""
+
+def calculate_total(expenses):
+    total=0
+    for x in expenses:
+        if x >0 :
+            total += x 
+            
+    return total
+
+bills = [500, 1200, -300, 800, 0]
+print(calculate_total(bills))
