@@ -726,13 +726,51 @@ uses {}"""
 
 """ Functions"""
 
-def calculate_total(expenses):
-    total=0
-    for x in expenses:
-        if x >0 :
-            total += x 
+# def calculate_total(expenses):
+#     total=0
+#     for x in expenses:
+#         if x >0 :
+#             total += x 
             
-    return total
+#     return total
 
-bills = [500, 1200, -300, 800, 0]
-print(calculate_total(bills))
+# bills = [500, 1200, -300, 800, 0]
+# print(calculate_total(bills))
+
+# def get_big_expenses(expenses, limit):
+#     big=[]
+
+#     for x in expenses:
+#         if x > limit:
+#             big.append(x)
+
+#     return big
+
+# bills=[500,1200,300,2500,800,1500]
+# print(get_big_expenses(bills, 1000))
+
+##---------------------------------------
+# def material_cost(qty,rate,delivery=200):
+#     total= (qty * rate) + delivery 
+#     return total 
+
+
+# print(material_cost(10,400))
+# print(material_cost(10,400,500))
+##---------------------------------------
+
+
+
+def count_materials(deliveries):
+    count={}
+    for x in deliveries :
+        x=x.strip()
+        if x in count:
+            count[x] +=1
+        else:
+            count[x]=1
+            
+    return count
+
+
+print(count_materials(deliveries = ["cement", " sand ", "cement", "brick", "sand", "cement "]))
