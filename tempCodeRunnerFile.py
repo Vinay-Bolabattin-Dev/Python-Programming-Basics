@@ -758,19 +758,57 @@ uses {}"""
 # print(material_cost(10,400))
 # print(material_cost(10,400,500))
 ##---------------------------------------
-
-
-
-def count_materials(deliveries):
-    count={}
-    for x in deliveries :
-        x=x.strip()
-        if x in count:
-            count[x] +=1
-        else:
-            count[x]=1
+# def count_materials(deliveries):
+#     count={}
+#     for x in deliveries :
+#         x=x.strip()
+#         if x in count:
+#             count[x] +=1
+#         else:
+#             count[x]=1
             
-    return count
+#     return count
 
 
-print(count_materials(deliveries = ["cement", " sand ", "cement", "brick", "sand", "cement "]))
+# print(count_materials(deliveries = ["cement", " sand ", "cement", "brick", "sand", "cement "]))
+
+##--------------------------------------------
+# def calc_overtime(hour_list, normal_limit=8, extra_rate=150):
+#     total_pay=0
+#     for h in hour_list:
+#         if h > normal_limit:
+#             extra_hours= h - normal_limit
+#             total_pay += extra_hours * extra_rate
+
+#     return total_pay
+
+# shift = [8, 10, 6, 11, 9]
+# print(calc_overtime(shift))           # Expected: 900
+# print(calc_overtime(shift, 8, 200))   # Expected: 1200
+##--------------------------------------------------------
+
+# def low_stock_items(inventory, min_qty =10):
+    
+#     low=[]
+
+#     for m , qty in inventory.items():
+#         if  qty < min_qty:
+#             low.append(m)
+
+#     return low
+
+# site_stock = {"cement": 25, "sand": 5, "bricks": 8, "steel": 15, "tiles": 3}
+# print(low_stock_items(site_stock))
+# print(low_stock_items(site_stock, 6))
+
+##--------------------------------------
+
+def low_stock_order_checking(materials , min_qty=10):
+    items=[]
+    for name, qty in materials.items():
+        if qty< min_qty:
+            items.append(name)
+
+    return items
+site_stock = {"cement": 25, "sand": 5, "bricks": 8, "steel": 15, "tiles": 3}
+print(low_stock_order_checking (site_stock , 5))
