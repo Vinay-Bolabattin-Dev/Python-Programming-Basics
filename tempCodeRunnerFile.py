@@ -803,12 +803,40 @@ uses {}"""
 
 ##--------------------------------------
 
-def low_stock_order_checking(materials , min_qty=10):
-    items=[]
-    for name, qty in materials.items():
-        if qty< min_qty:
-            items.append(name)
+# def low_stock_order_checking(materials , min_qty=10):
+#     items=[]
+#     for name, qty in materials.items():
+#         if qty< min_qty:
+#             items.append(name)
 
-    return items
-site_stock = {"cement": 25, "sand": 5, "bricks": 8, "steel": 15, "tiles": 3}
-print(low_stock_order_checking (site_stock , 5))
+#     return items
+# site_stock = {"cement": 25, "sand": 5, "bricks": 8, "steel": 15, "tiles": 3}
+# print(low_stock_order_checking (site_stock , 5))
+
+##------------------------------------------------
+# def expensive_materials(prices, limit =500):
+#     rich_stock=[]
+#     for item, rates in  prices.items():
+#         if rates >=limit:
+#             rich_stock.append(item)
+
+#     return rich_stock
+
+# rates = {"cement": 420, "steel": 650, "paint": 500, "sand": 180, "tiles": 720}
+# print(expensive_materials(rates))
+# print(expensive_materials(rates, 600))
+
+##------------------------------------
+def apply_discount(prices,discount=50):
+    discounted={}
+    for item, rate in prices.items():
+        new_value = rate - discount
+        discounted[item]=new_value
+
+    return discounted
+
+rates = {"cement": 420, "steel": 650, "paint": 500}
+print(apply_discount(rates))
+print(apply_discount(rates, 100))
+
+  
