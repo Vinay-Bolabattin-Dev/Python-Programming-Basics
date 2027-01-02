@@ -827,16 +827,30 @@ uses {}"""
 # print(expensive_materials(rates, 600))
 
 ##------------------------------------
-def apply_discount(prices,discount=50):
-    discounted={}
-    for item, rate in prices.items():
-        new_value = rate - discount
-        discounted[item]=new_value
+# def apply_discount(prices,discount=50):
+#     discounted={}
+#     for item, rate in prices.items():
+#         new_value = rate - discount
+#         discounted[item]=new_value
 
-    return discounted
+#     return discounted
 
-rates = {"cement": 420, "steel": 650, "paint": 500}
-print(apply_discount(rates))
-print(apply_discount(rates, 100))
+# rates = {"cement": 420, "steel": 650, "paint": 500}
+# print(apply_discount(rates))
+# print(apply_discount(rates, 100))
 
-  
+##-----------------------------------
+def apply_hike(prices, limit=500, hike=50):
+    updated_price={}
+
+    for material, rate in prices.items():
+        if rate <limit:
+            new_value=rate + hike
+            updated_price[material]=new_value
+        else:
+            updated_price[material]=rate
+    return updated_price
+
+rates = {"cement": 420, "steel": 650, "paint": 500, "sand": 180}
+print(apply_hike(rates))
+print(apply_hike(rates, 600, 100))
